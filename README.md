@@ -1,14 +1,17 @@
-# JG Transporte — vista previa
+# Ruta JG — vista previa (dirección de lujo)
 
 Landing page de borrador para el proyecto de transporte ejecutivo y tours de Jorge Granados
 (traslados al aeropuerto, tour a Tequila, tour a Chapala — camioneta Explorer / Avanza).
 
+Dirección visual: editorial de lujo (carbón / hueso / cobre), inspirada en Blacklane,
+Wheely y chauffeur services de hoteles cinco estrellas.
+
 ## Estado
 
-Es una **vista previa**, no la página final. Nombre de marca, precios pendientes
-(Tequila en Explorer, Chapala en Avanza, aeropuerto), número de WhatsApp y fotos reales
-de los vehículos siguen marcados como placeholder dentro del HTML — buscar las cajas con
-borde punteado ámbar.
+Es una vista previa, no la página final. Nombre de marca, precios pendientes
+(Tequila en Explorer, Chapala en Avanza, aeropuerto), número de WhatsApp, fotos reales
+de los vehículos e itinerarios de los tours siguen marcados como placeholder
+("tarifa a consultar" / "disponible pronto") dentro del HTML.
 
 ## Contenido
 
