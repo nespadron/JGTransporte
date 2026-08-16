@@ -1,23 +1,25 @@
-# Ruta JG — vista previa (dirección de lujo)
+# Ruta JG — sitio
 
-Landing page de borrador para el proyecto de transporte ejecutivo y tours de Jorge Granados
-(traslados al aeropuerto, tour a Tequila, tour a Chapala — camioneta Explorer / Avanza).
+Landing page del servicio de transporte ejecutivo y tours de Jorge Granados.
+WhatsApp conectado: 33 2237 8907.
 
-Dirección visual: editorial de lujo (carbón / hueso / cobre), inspirada en Blacklane,
-Wheely y chauffeur services de hoteles cinco estrellas.
+## Fotos
 
-## Estado
+15 fotos reales. Tarjeta de Tequila: barricas de Tres Mujeres.
+Tarjeta de Chapala: grupo llegando a Los 3 Potrillos.
+Galería "En el camino": 9 fotos de tours anteriores.
 
-Es una vista previa, no la página final. Nombre de marca, precios pendientes
-(Tequila en Explorer, Chapala en Avanza, aeropuerto), número de WhatsApp, fotos reales
-de los vehículos e itinerarios de los tours siguen marcados como placeholder
-("tarifa a consultar" / "disponible pronto") dentro del HTML.
+## Verificado
 
-## Contenido
+Chromium a 360-1920 px: sin scroll horizontal, sin imágenes rotas,
+sin errores de consola.
 
-- `index.html` — página completa, autocontenida (CSS y fuentes embebidas, sin dependencias externas).
+## Pendiente
 
-## Publicar con GitHub Pages (opcional)
+- Nombre de marca definitivo
+- Foto mejor de la Avanza (la actual es de estacionamiento techado)
+- Itinerario completo de cada tour
 
-1. Settings → Pages → Branch: `main` / carpeta `/ (root)`.
-2. La página queda en `https://<usuario>.github.io/JGTransporte/`.
+## Publicar
+
+Settings -> Pages -> Branch `main`, carpeta `/ (root)`.
