@@ -17,9 +17,14 @@ sin errores de consola.
 ## Pendiente
 
 - Nombre de marca definitivo
-- Foto mejor de la Avanza (la actual es de estacionamiento techado)
 - Itinerario completo de cada tour
 
 ## Publicar
 
 Settings -> Pages -> Branch `main`, carpeta `/ (root)`.
+
+## Cambios 14 dic 2026
+
+- Suburban como categoría Top VIP (tarjeta oscura, primera de tres).
+- Sección "Servicio de disposición": por hora, mínimo 3 h en GDL y 5 h foráneo.
+- Avanza con foto nueva (terminal del aeropuerto) y 8 fotos nuevas en la galería, en `img/`.
