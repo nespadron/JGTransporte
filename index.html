@@ -4,21 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ruta JG — Transporte ejecutivo y tours en Guadalajara</title>
-<meta name="description" content="Suburban, Explorer y Avanza con chofer en Guadalajara. Traslados, servicio por hora, tours a Tequila y Chapala, y bodas y eventos. Cotiza por WhatsApp.">
+<meta name="description" content="Escalade, Suburban, Explorer y Avanza con chofer en Guadalajara. Traslados, servicio por hora, tours a Tequila y Chapala, y bodas y eventos. Cotiza por WhatsApp.">
 <meta name="theme-color" content="#0d0d0d">
 <link rel="canonical" href="https://nespadron.github.io/JGTransporte/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMGQwZDBkIi8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2IwOGQ1NyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSI0IiBmaWxsPSIjYjA4ZDU3Ii8+Cjwvc3ZnPgo=">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nespadron.github.io/JGTransporte/">
 <meta property="og:title" content="Ruta JG — Transporte ejecutivo y tours en Guadalajara">
-<meta property="og:description" content="Suburban, Explorer y Avanza con chofer en Guadalajara. Traslados, servicio por hora, tours a Tequila y Chapala, y bodas y eventos. Cotiza por WhatsApp.">
+<meta property="og:description" content="Escalade, Suburban, Explorer y Avanza con chofer en Guadalajara. Traslados, servicio por hora, tours a Tequila y Chapala, y bodas y eventos. Cotiza por WhatsApp.">
 <meta property="og:image" content="https://nespadron.github.io/JGTransporte/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_MX">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ruta JG — Transporte ejecutivo y tours en Guadalajara">
-<meta name="twitter:description" content="Suburban, Explorer y Avanza con chofer en Guadalajara. Traslados, servicio por hora, tours a Tequila y Chapala, y bodas y eventos. Cotiza por WhatsApp.">
+<meta name="twitter:description" content="Escalade, Suburban, Explorer y Avanza con chofer en Guadalajara. Traslados, servicio por hora, tours a Tequila y Chapala, y bodas y eventos. Cotiza por WhatsApp.">
 <meta name="twitter:image" content="https://nespadron.github.io/JGTransporte/og-image.jpg">
 </head>
 <body>
@@ -367,6 +367,52 @@
   .nivel.vip .fare-list { border-top-color: var(--rule); }
   .nivel-art.suburban-photo { background: url("suburban-1.jpg") center 55% / cover no-repeat; }
   .nivel-art.avanza-photo { background: url("aeropuerto-terminal.jpg") center 55% / cover no-repeat !important; }
+  /* ---------- Escalade: signature ---------- */
+  .signature { position: relative; display: grid; grid-template-columns: 1.25fr 1fr; background: #0a0908; color: var(--bone); margin: 0 clamp(0px, 2vw, 24px) clamp(28px, 4vw, 44px); overflow: hidden; isolation: isolate; }
+  .signature::before { content: ""; position: absolute; inset: 0; border: 1px solid transparent; background: linear-gradient(120deg, rgba(201,165,110,0.55), rgba(201,165,110,0.05) 40%, rgba(201,165,110,0.45)) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; z-index: 3; }
+  .sig-media { position: relative; min-height: clamp(320px, 42vw, 560px); overflow: hidden; }
+  .sig-media .sig-main { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 60%; }
+  .sig-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 55%, #0a0908 100%), linear-gradient(0deg, rgba(10,9,8,0.55) 0%, transparent 40%); }
+  .sig-inset { position: absolute; right: clamp(16px, 3vw, 36px); bottom: clamp(16px, 3vw, 36px); width: 42%; aspect-ratio: 4 / 3; margin: 0; overflow: hidden; z-index: 2; box-shadow: 0 18px 40px rgba(0,0,0,0.55); outline: 1px solid rgba(201,165,110,0.6); outline-offset: 4px; }
+  .sig-inset img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 70%; display: block; }
+  .sig-inset figcaption { position: absolute; left: 10px; bottom: 8px; font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: #f3efe4; text-shadow: 0 1px 5px rgba(0,0,0,0.8); }
+  .sig-body { position: relative; z-index: 2; padding: clamp(40px, 5vw, 72px) clamp(28px, 4vw, 64px); display: flex; flex-direction: column; justify-content: center; }
+  .sig-eyebrow { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--copper-bright); font-weight: 500; display: flex; align-items: center; gap: 12px; }
+  .sig-eyebrow::before { content: ""; width: 36px; height: 1px; background: var(--copper-bright); transform-origin: left; }
+  .signature h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.4rem, 4.6vw, 3.6rem); margin-top: 16px; line-height: 1; }
+  .signature h3 em { color: var(--copper-bright); font-style: italic; }
+  .sig-desc { margin-top: 18px; color: var(--bone-dim); font-size: 0.98rem; max-width: 42ch; }
+  .sig-list { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid rgba(201,165,110,0.25); }
+  .sig-list li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(201,165,110,0.14); font-size: 0.92rem; }
+  .sig-list li span { font-family: var(--font-display); font-style: italic; color: var(--bone-dim); opacity: 0.8; white-space: nowrap; }
+  .sig-cta { margin-top: 32px; }
+  .sig-cta a { display: inline-block; padding: 14px 26px; border: 1px solid var(--copper-bright); color: var(--bone); text-decoration: none; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; background: linear-gradient(90deg, var(--copper-bright) 0 0) no-repeat left / 0% 100%; }
+  .sig-cta a:hover, .sig-cta a:focus-visible { background-size: 100% 100%; color: #0a0908; }
+  @media (max-width: 900px) { .signature { grid-template-columns: 1fr; } .sig-media::after { background: linear-gradient(0deg, #0a0908 0%, transparent 45%); } .sig-media { min-height: 0; aspect-ratio: 1 / 1; } .sig-media .sig-main { object-position: 30% 60%; } .sig-inset { width: 44%; bottom: 36px; right: 14px; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .signature.reveal { transform: none; transition: opacity 900ms ease-out; }
+    .sig-main { transform: scale(1.1); transition: transform 2400ms cubic-bezier(.2,.7,.2,1); }
+    .signature.in .sig-main { transform: scale(1); }
+    .sig-inset { opacity: 0; transform: translateY(26px); transition: opacity 900ms ease-out 700ms, transform 1100ms cubic-bezier(.2,.7,.2,1) 700ms; }
+    .signature.in .sig-inset { opacity: 1; transform: none; }
+    .sig-body > * { opacity: 0; transform: translateY(14px); transition: opacity 800ms ease-out, transform 800ms ease-out; }
+    .signature.in .sig-body > * { opacity: 1; transform: none; }
+    .signature.in .sig-body > :nth-child(2) { transition-delay: 150ms; } .signature.in .sig-body > :nth-child(3) { transition-delay: 300ms; }
+    .signature.in .sig-body > :nth-child(4) { transition-delay: 450ms; } .signature.in .sig-body > :nth-child(5) { transition-delay: 600ms; }
+    .sig-eyebrow::before { transform: scaleX(0); transition: transform 1000ms ease-out 300ms; }
+    .signature.in .sig-eyebrow::before { transform: scaleX(1); }
+    .signature::after { content: ""; position: absolute; top: 0; bottom: 0; width: 30%; left: -40%; background: linear-gradient(100deg, transparent, rgba(255,240,210,0.07), transparent); z-index: 2; pointer-events: none; }
+    .signature.in::after { animation: sig-sheen 2600ms ease-in-out 900ms 1 forwards; }
+    .sig-inset img { transition: transform 600ms ease-out; } .sig-inset:hover img { transform: scale(1.05); }
+    .sig-cta a { transition: background-size 450ms ease-out, color 450ms ease-out; }
+  }
+  @keyframes sig-sheen { to { left: 120%; } }
+  .nivel-thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: -24px 0 32px; }
+  .nivel-thumbs figure { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; position: relative; }
+  .nivel-thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .nivel-thumbs figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10,9,7,0.7) 0%, transparent 45%); }
+  .nivel-thumbs figcaption { z-index: 1; position: absolute; left: 10px; bottom: 8px; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: #f3efe4; text-shadow: 0 1px 5px rgba(0,0,0,0.7); }
+  .pago-line { margin-top: 14px; font-size: 0.86rem; letter-spacing: 0.04em; color: var(--copper-soft); }
   /* ---------- disposición ---------- */
   .disposicion { background: var(--ink-1); color: var(--bone); padding: clamp(72px, 10vw, 130px) 0; border-top: 1px solid var(--rule); }
   .disposicion .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(36px, 5vw, 72px); align-items: center; }
@@ -505,10 +551,31 @@
 <section class="niveles" id="niveles">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">Tres niveles de servicio</span>
-      <h2>Suburban, Explorer y Avanza</h2>
-      <p>Mismo estándar de puntualidad y trato, tres presupuestos distintos. Elige según la ocasión.</p>
+      <span class="eyebrow">Cuatro niveles de servicio</span>
+      <h2>Escalade, Suburban, Explorer y Avanza</h2>
+      <p>Mismo estándar de puntualidad y trato, cuatro presupuestos distintos. Elige según la ocasión.</p>
+      <p class="pago-line">Aceptamos pago con tarjeta y en efectivo.</p>
     </div>
+  </div>
+
+  <div class="wrap" style="padding: 0;">
+    <article class="signature reveal" id="escalade">
+      <div class="sig-media">
+        <img class="sig-main" src="escalade-frente.jpg" alt="Cadillac Escalade blanca, de frente, con rines negros" loading="lazy">
+        <figure class="sig-inset"><img src="escalade-boda.jpg" alt="Cadillac Escalade decorada con flores y moños blancos afuera de una capilla" loading="lazy"><figcaption>Lista para la boda</figcaption></figure>
+      </div>
+      <div class="sig-body">
+        <span class="sig-eyebrow">Signature · lo más premium</span>
+        <h3>Cadillac <em>Escalade</em></h3>
+        <p class="sig-desc">Para cuando el viaje también es parte del evento. Llegadas que se notan, bodas que se recuerdan y ejecutivos que no esperan.</p>
+        <ul class="sig-list">
+          <li>Bodas y XV años <span>cotización a la medida</span></li>
+          <li>Traslado ejecutivo al aeropuerto <span>cotización a la medida</span></li>
+          <li>Servicio de disposición por hora <span>cotización a la medida</span></li>
+        </ul>
+        <div class="sig-cta"><a href="https://wa.me/523322378907?text=Hola%21%20Quiero%20cotizar%20un%20viaje%20con%20la%20Escalade" target="_blank" rel="noopener">Reservar Escalade</a></div>
+      </div>
+    </article>
   </div>
 
   <div class="wrap" style="padding: 0;">
@@ -518,9 +585,13 @@
           <div class="sheen"></div>
           <span class="mark">Chevrolet Suburban</span>
         </div>
+        <div class="nivel-thumbs">
+          <figure><img src="suburban-blanca.jpg" alt="Chevrolet Suburban blanca en la entrada de un hotel en Guadalajara" loading="lazy" style="object-position: center 70%;"><figcaption>Por fuera</figcaption></figure>
+          <figure><img src="suburban-interior.jpg" alt="Interior de la Suburban: segunda y tercera fila en piel" loading="lazy" style="object-position: center 65%;"><figcaption>Por dentro</figcaption></figure>
+        </div>
         <span class="nivel-eyebrow">Top VIP</span>
         <h3>Suburban</h3>
-        <p class="veh-desc">Nuestra categoría más cómoda. Para ejecutivos, bodas, eventos y llegadas al aeropuerto donde la primera impresión cuenta.</p>
+        <p class="veh-desc">Espacio de sobra para todo el grupo y su equipaje. Para ejecutivos, bodas, eventos y llegadas al aeropuerto donde la primera impresión cuenta.</p>
         <div class="fare-list">
           <div class="fare-row">
             <div class="f-label">Traslado al aeropuerto<span>Punto a punto, con equipaje</span></div>
@@ -541,6 +612,10 @@
         <div class="nivel-art explorer-photo">
           <div class="sheen"></div>
           <span class="mark">Ford Explorer</span>
+        </div>
+        <div class="nivel-thumbs">
+          <figure><img src="aeropuerto-gdl.jpg" alt="Ford Explorer en el Aeropuerto Internacional de Guadalajara" loading="lazy"><figcaption>En el aeropuerto</figcaption></figure>
+          <figure><img src="explorer-interior.jpg" alt="Interior de la Explorer: segunda fila en piel con descansabrazos" loading="lazy" style="object-position: center 55%;"><figcaption>Por dentro</figcaption></figure>
         </div>
         <span class="nivel-eyebrow">Nivel ejecutivo</span>
         <h3>Explorer</h3>
@@ -614,12 +689,12 @@
       <div class="step reveal">
         <div class="step-num"><em>01</em></div>
         <h3>Escribes y cotizas</h3>
-        <p>Cuéntanos fecha, destino y cuántos van. Respondemos el mismo día con precio.</p>
+        <p>Cuéntanos fecha, destino y cuántos van. Respondemos el mismo día con precio. Pagas con tarjeta o en efectivo.</p>
       </div>
       <div class="step reveal">
         <div class="step-num"><em>02</em></div>
         <h3>Se asigna el vehículo</h3>
-        <p>Suburban, Explorer, Avanza, o alguien de nuestra red de confianza si están ocupadas.</p>
+        <p>Escalade, Suburban, Explorer, Avanza, o alguien de nuestra red de confianza si están ocupadas.</p>
       </div>
       <div class="step reveal">
         <div class="step-num"><em>03</em></div>
@@ -670,6 +745,8 @@
       </div>
       <div class="gallery-wrap">
       <div class="gallery-strip">
+        <figure><img src="suburban-blanca.jpg" alt="Chevrolet Suburban blanca en la entrada de un hotel en Guadalajara" loading="lazy"></figure>
+        <figure><img src="suburban-interior.jpg" alt="Interior de la Suburban: segunda y tercera fila en piel" loading="lazy"></figure>
         <figure><img src="suburban-3.jpg" alt="Chevrolet Suburban plateada junto a la bandera de México" loading="lazy"></figure>
         <figure><img src="aeropuerto-gdl.jpg" alt="Ford Explorer en el Aeropuerto Internacional de Guadalajara" loading="lazy"></figure>
         <figure><img src="hotel-ac-noche.jpg" alt="Ford Explorer de noche en la entrada del AC Hotel Guadalajara" loading="lazy"></figure>
@@ -708,7 +785,7 @@
     <div class="reveal">
       <span class="eyebrow">También para tus celebraciones</span>
       <h2>Bodas y eventos</h2>
-      <p class="prose-text">La Explorer también sale vestida de fiesta. La preparamos para la ocasión — floristería, listones, el detalle que pidas — y llega puntual al altar, al salón o a donde la necesites.</p>
+      <p class="prose-text">La Explorer también sale vestida de fiesta. La preparamos para la ocasión — floristería, listones, el detalle que pidas — y llega puntual al altar, al salón o a donde la necesites. Y si la ocasión pide lo máximo, la <a href="#escalade" style="color:inherit;">Escalade</a> también sale de blanco.</p>
       <ul class="occasions">
         <li>Bodas</li>
         <li>XV años</li>
@@ -736,6 +813,8 @@
       <div class="cp-value">33 2237 8907</div>
       <span class="cp-label">Cobertura</span>
       <div class="cp-value" style="font-size:1rem;">Guadalajara y área metropolitana</div>
+      <span class="cp-label">Formas de pago</span>
+      <div class="cp-value" style="font-size:1rem;">Tarjeta o efectivo</div>
       <p class="cp-note">Reservas por calendario — disponibles próximamente.</p>
     </div>
   </div>
